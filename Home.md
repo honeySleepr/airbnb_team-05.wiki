@@ -13,12 +13,12 @@
 ```
 team-05
  | 
- | - iOS (개발)
+ | - develop-iOS (개발)
  |     |
  |     | - iOS-#이슈번호
  |  
  | - deploy (배포)
- | - BE (개발)
+ | - develop-BE (개발)
        |
        | - BE-#이슈번호
  
