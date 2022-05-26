@@ -28,7 +28,7 @@ team-05
  ### 커밋 규칙
  
  ```
- [#이슈번호]feat :sparkles:: 제목
+feat :sparkles:: 제목
  
  - 내용1
  - 내용2
