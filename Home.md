@@ -1,3 +1,8 @@
+### 멤버
+- ios : Jason
+- Backend : BC. Nori
+
+
 ## 그라운드 룰
 
 
